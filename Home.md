@@ -1,0 +1,3 @@
+
+## Welcome to the LFG wiki! 
+***LFG*** is a community building website that focuses on the social aspect of gaming. Users add to the community creating groups or guilds that hold events or gaming sessions. Users are able to join groups and RSVP for events they would like to attend. Games with the most upcoming events are displayed in the feature area, just above the user's feed. Users are able to subscribe to particular games, or groups to find like-minded people to play their favorite games with!
