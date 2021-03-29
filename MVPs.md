@@ -13,3 +13,11 @@
 
 ### Likes
 * Users should be able to like stories they enjoyed or found helpful.
+
+### Categories (Stretch)
+* Users should be able to select a category to see only the articles that match their interests. 
+
+### Search (Stretch)
+* Users should be able to search stories by title to find particular stories they would like to read.
+
+
