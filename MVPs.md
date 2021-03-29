@@ -5,10 +5,8 @@
 ### Comments
 * Registered and logged in users should be able to comment on stories to share their thoughts.
 
-### Follows
+### Follows & Feed
 * Registered and logged in users should be able to follow authors.
-
-### Feed
 * Registered and logged in users should have a custom feed populated with stories by authors they follow.
 
 ### Likes
