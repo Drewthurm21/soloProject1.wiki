@@ -3,10 +3,10 @@ Welcome to Freedium! Freedium is a clone of Medium.com. It provides an open foru
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-[MVPs](https://github.com/Drewthurm21/soloProject1/wiki/MVPs)
+These are the [MVPs](https://github.com/Drewthurm21/soloProject1/wiki/MVPs)
 
-[User Stories](https://github.com/Drewthurm21/soloProject1/wiki/User-Stories)
+Here are our [User Stories](https://github.com/Drewthurm21/soloProject1/wiki/User-Stories)
 
-### Database
+Checkout our [Database](https://github.com/Drewthurm21/soloProject1/wiki/Database-Schema)
 
 
