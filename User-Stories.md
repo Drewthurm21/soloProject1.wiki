@@ -1,7 +1,5 @@
 # Browsing the page:
 
-As an unregistered user I'd like to land on the main page to see news articles and blogs that I can read.
-
 ### The Navbar
 * The Navigation bar should contain buttons that allow me to navigate the site easily.
 * (STRETCH GOAL) I want a search bar that I can type into to find stories by title.
