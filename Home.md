@@ -5,10 +5,8 @@ Welcome to Freedium! Freedium is a clone of Medium.com. It provides an open foru
 
 [MVPs](https://github.com/Drewthurm21/soloProject1/wiki/MVPs)
 
-## Database
+### Mockups
 
-
-## Mockups
-
+### Database
 
 
