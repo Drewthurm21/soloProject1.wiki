@@ -1,1 +1,12 @@
-Welcome to Freedium. Freedium is a clone of Medium.com. It provides an open forum where amateur and professional journalists & bloggers have the opportunity to talk, share and teach. This is a community-built news and blog forum where users can find tutorials, share their experience, and discuss any topics they are passionate about!
+# Freedium
+
+Welcome to Freedium! Freedium is a clone of Medium.com. It provides an open forum where amateur and professional journalists & bloggers have the opportunity to talk, share and teach. This is a community-built news and blog forum where users can find tutorials, share their experience, and discuss any topics they are passionate about!
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## Live Project
+[GoodGames](https://goodgames-appacademy.herokuapp.com/)
+
+## Planning Phase
+
