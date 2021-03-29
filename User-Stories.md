@@ -1,6 +1,6 @@
 # Freedium
 
-##Browsing the page:
+## Browsing the page:
 As an unregistered user I'd like to land on the main page to see news articles and blogs that I can read.
 
 The Navbar> 
