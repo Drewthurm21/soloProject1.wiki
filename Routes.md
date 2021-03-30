@@ -20,20 +20,17 @@
 ## User api routes
 
 ### Register for a new account
-  * /api/register
+  * /api/user
+
 
 ### Delete your account
-  * /api/delete
+  * /api/
 
 ### Log into your account
-  * /api/session
+  * /api/session (POST)
 
 ### Log out of your account
-  * /api/session
+  * /api/session (DELETE)
 
 ### Follow an author you like
-  * /api/follow
-
-### Show your profile page
-  * /api/myprofile (page to update user profile settings and/or delete account)
-
+  * /api/follow (POST)
