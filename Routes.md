@@ -1,4 +1,4 @@
-## Navigating the site
+# Navigating the site
 
 ### show the main splash page to an unverified user.
   * /
@@ -17,11 +17,10 @@
 
 ***
 
-## User api routes
+# User api routes
 
 ### Register for a new account
   * /api/user
-
 
 ### Delete your account
   * /api/
@@ -34,3 +33,6 @@
 
 ### Follow an author you like
   * /api/follow (POST)
+
+### Get available stories to read.
+  * /api/stories
